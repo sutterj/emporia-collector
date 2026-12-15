@@ -4,10 +4,22 @@ Thanks for your interest in contributing to emporia-collector!
 
 ## Development Setup
 
-1. Clone the repo and create a branch:
+1. If you don't have write access, fork the repository on GitHub, then clone
+   your fork (replace `YOUR-USERNAME` with your GitHub username):
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/emporia-collector.git
+   ```
+
+   If you have write access, you can clone the upstream repository directly:
 
    ```bash
    git clone https://github.com/sutterj/emporia-collector.git
+   ```
+
+   Either way, create a branch in your local clone:
+
+   ```bash
    cd emporia-collector
    git checkout -b your-feature
    ```
@@ -39,8 +51,10 @@ docker compose up --build
 
 1. Ensure tests pass and coverage doesn't regress.
 2. Keep commits focused (one logical change per commit).
-3. Open a pull request against `main` with a clear description of what and why.
-4. CI must pass before merge.
+3. Push your branch to `origin` with `git push -u origin your-feature`.
+4. Open a pull request from your branch to `sutterj/emporia-collector:main`.
+   Describe what changed and why.
+5. CI must pass before merge.
 
 ## Code Style
 
