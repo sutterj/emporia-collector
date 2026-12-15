@@ -4,12 +4,22 @@ Thanks for your interest in contributing to emporia-collector!
 
 ## Development Setup
 
-1. If you don't have write access, fork the repository on GitHub. Clone your
-   fork (replace `YOUR-USERNAME` with your GitHub username) and create a branch.
-   If you have write access, you can clone `sutterj/emporia-collector` directly.
+1. If you don't have write access, fork the repository on GitHub, then clone
+   your fork (replace `YOUR-USERNAME` with your GitHub username):
 
    ```bash
    git clone https://github.com/YOUR-USERNAME/emporia-collector.git
+   ```
+
+   If you have write access, you can clone the upstream repository directly:
+
+   ```bash
+   git clone https://github.com/sutterj/emporia-collector.git
+   ```
+
+   Either way, create a branch in your local clone:
+
+   ```bash
    cd emporia-collector
    git checkout -b your-feature
    ```
