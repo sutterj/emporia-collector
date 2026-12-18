@@ -1,4 +1,4 @@
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 # Non-root user for security
 RUN useradd --create-home --shell /bin/false collector
